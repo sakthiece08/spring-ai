@@ -26,6 +26,6 @@ public class ChatController {
 
     record Input(String prompt) {
     }
-    record Output(String response) {
+    public record Output(String response) {
     }
 }

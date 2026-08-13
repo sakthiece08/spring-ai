@@ -4,7 +4,8 @@ In order to use OpenAI we need either subscription or credits. We can use below 
 
 * Gemini (Free with limitations)
 * Groq (Free with limitations)
-* OpenRouter (Free to use with free model)
+* DeepSeek (Need subscription)
+* OpenRouter (Free to use with free model, supports both OpenAI and Anthropic models)
 * Docker Model Runner (DMR) (Free - Running models locally)
 
 **Technologies used in this project:**
@@ -48,3 +49,24 @@ spring.ai.openai.chat.temperature=1
 
 logging.level.org.springframework.ai.chat.client.advisor=DEBUG
 ```
+
+### Gemini Config
+- Go to [Google AI Studio](https://aistudio.google.com/app/apikey) and create an API Key.
+- Set the environment variable: `GEMINI_API_KEY=YOUR_TOKEN_VALUE_HERE`.
+
+### Groq Config
+- Go to [Groq Console](https://console.groq.com/keys) and create an API Key.
+- Set the environment variable: `GROQ_API_KEY=YOUR_TOKEN_VALUE_HERE`.
+
+### DeepSeek Config
+- Go to [DeepSeek Platform](https://platform.deepseek.com/api_keys) and create an API Key.
+- Set the environment variable: `DEEPSEEK_API_KEY=YOUR_TOKEN_VALUE_HERE`.
+
+### OpenRouter Config
+- Go to [OpenRouter Settings](https://openrouter.ai/settings/keys) and create an API Key.
+- Set the environment variable: `OPENROUTER_API_KEY=YOUR_TOKEN_VALUE_HERE`.
+- To view the free models, visit [OpenRouter Models](https://openrouter.ai/models) and search for "free".
+
+### Docker Model Runner
+- Install Docker Desktop and set up Docker Model Runner by following the [Docker Model Runner Documentation](https://docs.docker.com/ai/model-runner/).
+- No API key is required for Docker Model Runner as it runs models locally.
