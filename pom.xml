@@ -18,6 +18,7 @@
     <modules>
         <module>01-openai-compact-chat</module>
         <module>02-ollama</module>
+        <module>03-anthropic-chat</module>
     </modules>
 
 </project>

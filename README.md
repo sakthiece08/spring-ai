@@ -70,3 +70,22 @@ logging.level.org.springframework.ai.chat.client.advisor=DEBUG
 ### Docker Model Runner
 - Install Docker Desktop and set up Docker Model Runner by following the [Docker Model Runner Documentation](https://docs.docker.com/ai/model-runner/).
 - No API key is required for Docker Model Runner as it runs models locally.
+
+### Starters
+```
+
+<dependency>
+    <groupId>org.springframework.ai</groupId>
+     <artifactId>spring-ai-starter-model-openai</artifactId>
+  </dependency>
+  
+ <dependency>
+	 <groupId>org.springframework.ai</groupId>
+	 <artifactId>spring-ai-starter-model-ollama</artifactId>
+</dependency>
+		
+<dependency>
+	<groupId>org.springframework.ai</groupId>
+	<artifactId>spring-ai-starter-model-anthropic</artifactId>
+</dependency>
+```
