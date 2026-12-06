@@ -89,3 +89,10 @@ logging.level.org.springframework.ai.chat.client.advisor=DEBUG
 	<artifactId>spring-ai-starter-model-anthropic</artifactId>
 </dependency>
 ```
+
+**Prompt:**
+* System Message
+* User Message
+```
+Prompt prompt = new Prompt(List.of(systemMessage, userMessage));
+```
